@@ -1,0 +1,13 @@
+﻿# Temporary Microsoft Office files
+~$*
+~WRL*.tmp
+*.tmp
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# VS Code workspace settings
+.vscode/
