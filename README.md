@@ -255,9 +255,8 @@ The dashboard allows users to explore production performance across the seven we
 
 ### Dashboard Deliverable
 
-- `powerbi/Volve_Production_Performance_Dashboard.pbix`: Editable Power BI report containing the two dashboard pages.
-- `reports/Volve_Production_Performance_Dashboard.pdf`: PDF export of the dashboard for viewing and sharing.
-
+- [Download the Editable Power BI Dashboard (.pbix)](powerbi/Volve_Production_Performance_Dashboard.pbix)
+- [View the Power BI Dashboard PDF](reports/Volve_Production_Performance_Dashboard.pdf)
 
 ## Final Validation
 
