@@ -230,6 +230,8 @@ The following charts were generated using Python and Matplotlib.
 
 ![Power BI Production Overview Dashboard](powerbi_dashboard_overview.png)
 
+![Power BI Production Trends Dashboard](powerbi_dashboard_trends.png)
+
 An interactive Power BI dashboard was developed to present the production analysis in a visual format.
 
 The dashboard contains two pages:
