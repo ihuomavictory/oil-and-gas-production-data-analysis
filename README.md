@@ -198,6 +198,34 @@ The EDA outputs are organised as follows:
 - `reports/EDA_Findings_Report.docx`: Editable Word report.
 - `reports/EDA_Findings_Report.pdf`: PDF version of the report.
 
+### EDA Visualisations
+
+The following charts were generated using Python and Matplotlib.
+
+#### 1. Annual Oil Production
+
+![Annual Oil Production](charts/annual_oil_production.png)
+
+#### 2. Oil Production by Well
+
+![Oil Production by Well](charts/oil_production_by_well.png)
+
+#### 3. Monthly Oil Production
+
+![Monthly Oil Production](charts/monthly_oil_production.png)
+
+#### 4. Monthly Oil Production Rate by Well
+
+![Monthly Oil Production Rate by Well](charts/Monthly%20Oil%20Production%20Rate%20by%20Well.png)
+
+#### 5. Monthly Oil Production Trend of the Top Two Wells
+
+![Monthly Oil Production Trend](charts/monthly%20oil%20production%20trend%20top%20two%20wells.png)
+
+#### 6. Monthly Water Cut Trends for F-12 H and F-14 H
+
+![Monthly Water Cut Trends](charts/monthly%20water%20cut%20trends%20f-12H%20and%20f-14H.png)
+
 ## Power BI Dashboard
 
 An interactive Power BI dashboard was developed to present the production analysis in a visual format.
