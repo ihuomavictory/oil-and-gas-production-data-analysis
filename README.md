@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project uses Python to clean, validate and analyse oil and gas production data, combining data quality investigation with exploratory data analysis to examine production performance across multiple wells.
+This project uses Python to clean, validate and analyse oil and gas production data. It combines data quality investigation with exploratory data analysis to examine production performance across multiple wells.
 
 The project uses the Volve production dataset, which contains daily production records from multiple wells. The dataset was examined to identify missing values, unusual measurements, inconsistent records and other data quality issues that could affect further analysis.
 
@@ -18,7 +18,7 @@ Key variables include:
 
 - `DATEPRD`: Production date.
 - `WELL_BORE_CODE`: Well identification code.
-- `ON_STREAM_HRS`: Number of hours the well was producing or operating.
+- `ON_STREAM_HRS`: Number of hours recorded as on-stream for the well.
 - `BORE_OIL_VOL`: Daily oil production volume.
 - `BORE_GAS_VOL`: Daily gas production volume.
 - `BORE_WAT_VOL`: Daily water production volume.
@@ -28,6 +28,7 @@ Key variables include:
 
 The original Excel workbook contains separate sheets for daily and monthly production data. This project focuses on the Daily Production Data sheet.
 
+
 ## Tools and Technologies
 
 The following tools and Python libraries were used in this project:
@@ -36,8 +37,8 @@ The following tools and Python libraries were used in this project:
 - **Pandas:** Used to load, examine, manipulate and analyse the production dataset.
 - **Matplotlib:** Used to create charts and visualise oil production and water cut trends.
 - **NumPy:** Used for numerical operations and validation of exported data.
-- **Openpyxl:** Used to read and write Excel workbooks.
-- **Visual Studio Code:** Development environment used to write and execute the Python script.
+- **openpyxl:** Used to read and write Excel workbooks.
+- **Visual Studio Code:** Development environment used to write and execute the Python scripts.
 - **Microsoft Excel:** Used to inspect the source dataset and review exported results.
 - **Power BI Desktop:** Used to build an interactive dashboard for production performance analysis and visualisation.
 
@@ -79,12 +80,15 @@ BI ANALYSIS PROJECT/
 ├── cleaned_production_data.xlsx
 ├── data_quality_review.xlsx
 ├── Volve production data.xlsx
+├── .gitignore
+├── DATA_SOURCE.md
+├── powerbi_dashboard_overview.png
+├── powerbi_dashboard_trends.png
 └── README.md
 ```
-
 ## Data Quality Checks and Investigation
 
-The dataset was examined using a series of automated checks to identify records that could affect the reliability of further analysis.
+The dataset was examined using a series of automated checks to identify records and patterns that could affect the reliability of further analysis.
 
 The checks covered the following areas:
 
@@ -104,7 +108,7 @@ The checks covered the following areas:
 
 8. **Production rate analysis:** Calculated oil and gas production rates using operating hours to investigate unusual daily production values.
 
-The investigation also examined patterns across wells and dates to distinguish possible data quality issues from operational conditions.
+The investigation also examined patterns across wells and dates to distinguish possible data quality issues from unusual but potentially valid operational conditions.
 
 ## Key Findings
 
@@ -124,11 +128,12 @@ The data quality investigation identified several issues and unusual patterns:
 
 - **Date gaps:** Ninety-nine gaps in daily records were identified across four wells. These were documented for further consideration rather than automatically treated as errors.
 
-The five consolidated quality flags recorded 1,316 total flag occurrences across 1,312 unique records requiring review. The difference exists because some records contained more than one flagged issue.
+The five consolidated quality flags recorded 1,316 flag occurrences across 1,312 unique records. The difference reflects records in which more than one data quality issue was identified.
+
 
 ## Cleaning Decisions and Treatment of Flagged Records
 
-The investigation findings were used to guide the cleaning process. Changes were not made simply because a value was missing or unusual.
+The data quality findings guided the cleaning decisions applied to the dataset. Values were not changed simply because they were missing, unusual or flagged during the investigation. Each issue was documented for review while preserving the original production records and measurements.
 
 The following decisions were applied:
 
@@ -159,7 +164,9 @@ This workbook contains four sheets:
 
 ### 2. Cleaned Production Data (`cleaned_production_data.xlsx`)
 
-This workbook contains the original production dataset alongside the additional data quality columns. It provides a working dataset for further analysis while preserving the original measurements.
+This workbook contains the original production dataset alongside seven additional data quality columns. These columns record identified issues and the number of flags associated with each record.
+
+All 15,634 original records and production measurements were retained. No original measurements were overwritten or automatically imputed.
 
 ## Exploratory Data Analysis (EDA)
 
@@ -176,18 +183,20 @@ The EDA covered:
 - Water-to-oil ratio and cumulative water cut.
 - Monthly water cut trends for the two largest producing wells.
 
-### Key EDA Findings
 
-- Total recorded oil production was 10,037,080.61.
-- F-12 H and F-14 H contributed a combined 84.91% of recorded oil production.
-- 2009 recorded the highest annual oil production.
-- December 2008 recorded the highest monthly oil production.
+## Key EDA Findings
+
+- Total recorded oil production was 10,037,080.61 Sm³.
+- F-12 H and F-14 H contributed a combined 84.91% of total recorded oil production.
+- 2009 recorded the highest annual oil production, with 2,684,392.04 Sm³.
+- December 2008 recorded the highest monthly oil production, with 276,638.95 Sm³.
 - Some zero-production periods coincided with zero recorded operating hours.
 - F-14 H recorded a cumulative water cut of 64.37%.
 
 The analysis also produced six visualisations covering well-level production contribution, annual production, monthly production, production rates and monthly water cut trends.
 
-### EDA Deliverables
+
+## EDA Deliverables
 
 The EDA outputs are organised as follows:
 
@@ -198,7 +207,7 @@ The EDA outputs are organised as follows:
 - `reports/EDA_Findings_Report.docx`: Editable Word report.
 - `reports/EDA_Findings_Report.pdf`: PDF version of the report.
 
-### EDA Visualisations
+## EDA Visualisations
 
 The following charts were generated using Python and Matplotlib.
 
@@ -287,10 +296,11 @@ A few limitations should be considered when interpreting the results:
 - No automatic imputation or deletion was performed because there was insufficient evidence to justify changing the original measurements.
 - The analysis is exploratory. Additional investigation using operational, reservoir and well history data would be needed to explain the causes behind the observed production trends.
 
+
 ## Conclusion
 
 This project involved cleaning, validating and analysing oil and gas production data using Python, followed by the development of an interactive Power BI dashboard.
 
-The work demonstrates the use of Python for data quality investigation, validation, data analysis and visualisation. Power BI was used to present production performance through interactive charts, summary indicators and well-level filters.
+The work demonstrates the use of Python for data quality investigation, validation, exploratory analysis and visualisation. Original production measurements were preserved, while identified data quality issues were documented for further review. Power BI was used to present production performance through interactive charts, summary indicators and well-level filters.
 
 The resulting dataset, analytical reports and dashboard provide a documented basis for examining production performance across the Volve field wells.
