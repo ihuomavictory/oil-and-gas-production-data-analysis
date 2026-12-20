@@ -42,6 +42,43 @@ The following tools and Python libraries were used in this project:
 - **Microsoft Excel:** Used to inspect the source dataset and review exported results.
 - **Power BI Desktop:** Used to build an interactive dashboard for production performance analysis and visualisation.
 
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ihuomavictory/oil-and-gas-production-data-analysis.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd oil-and-gas-production-data-analysis
+```
+
+### 3. Install the required libraries
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 4. Run the Python scripts
+
+Run the initial data exploration and cleaning script:
+
+```bash
+python notebooks/01_initial_data_exploration.py
+```
+
+Then run the exploratory data analysis script:
+
+```bash
+python notebooks/02_exploratory_data_analysis.py
+```
+
+The scripts use the original Volve production dataset included in the project repository.
+
 ## Project Structure
 
 ```text
@@ -84,6 +121,7 @@ BI ANALYSIS PROJECT/
 ├── DATA_SOURCE.md
 ├── powerbi_dashboard_overview.png
 ├── powerbi_dashboard_trends.png
+├── requirements.txt
 └── README.md
 ```
 ## Data Quality Checks and Investigation
